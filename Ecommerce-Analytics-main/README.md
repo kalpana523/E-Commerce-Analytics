@@ -1,5 +1,5 @@
 📊 E-Commerce Sales Analytics Dashboard
-🔗 Live Demo:https://ecommerce-analytics1-d9prowngtyeqblir3f4pfs.streamlit.app/
+🔗 Live Demo:https://e-commerce-analytics-bxwqje3hj6mchiwtuqskr9.streamlit.app/
 
 A powerful, interactive analytics dashboard built with Python and Streamlit. This tool transforms raw e-commerce sales data into actionable insights, featuring automated data cleaning, executive KPIs, and advanced Customer Segmentation (RFM Analysis).
 
@@ -48,8 +48,6 @@ Run the application
 streamlit run dashboard.py
 
 
-View in Browser
-The app will automatically open at http://localhost:8501.
 
 📂 Expected CSV Format
 
