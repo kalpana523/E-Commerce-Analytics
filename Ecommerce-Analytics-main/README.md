@@ -33,7 +33,7 @@ Date Range Filtering: Dynamically slice data by specific time periods.
 
 Clone the repository
 
-git clone [https://github.com/kalpana523/Ecommerce-Analytics](http(https://github.com/kalpana523/E-Commerce-Analytics.git))
+git clone [https://github.com/kalpana523/Ecommerce-Analytics](https://github.com/kalpana523/E-Commerce-Analytics.git)
 cd ecommerce-dashboard
 
 
